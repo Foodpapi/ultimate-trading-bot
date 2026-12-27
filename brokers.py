@@ -247,7 +247,8 @@ class Crypto(Broker):
         return float(self.ex.fetch_balance()["total"].get(self.assets[a]["symbol"].split("/")[0], 0) or 0)
     def equity(self):
         bal = self.ex.fetch_balance()["total"]
-        total = float(bal.get("USD", 0) or 0)
+        quotes = {s["symbol"].split("/")[1] for s in self.assets.values()} or {"USD"}
+        total = sum(float(bal.get(q, 0) or 0) for q in quotes)
         for a, s in self.assets.items():
             units = float(bal.get(s["symbol"].split("/")[0], 0) or 0)
             total += units * self.price(a) if units else 0

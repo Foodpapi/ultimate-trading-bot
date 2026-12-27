@@ -4,7 +4,7 @@ Once a day: if Bitcoin is above its 20-day average, put the account into the coi
 3-day rise. If Bitcoin is below it, or nothing rose, hold cash. Spot only, no borrowing.
 
   python rocket.py                    backtest
-  python rocket.py --signal           what would it hold today (Coinbase prices, no keys needed)
+  python rocket.py --signal           what would it hold today (Crypto.com prices, no keys needed)
   python rocket.py --trade            preview orders on your account
   python rocket.py --trade --execute  send them (REAL MONEY)
 
@@ -38,7 +38,7 @@ def backtest():
         print(f"{label:13s} $10,000 -> ${10000 * e.iloc[-1]:,.0f}   worst fall {(e / e.cummax().clip(lower=1) - 1).min():.0%}")
 
 def live(trade, execute):
-    ex_cfg = {"type": "ccxt", "exchange": "coinbase", "assets": {a: {"cls": "crypto", "symbol": f"{a}/USD"} for a in COINS}}
+    ex_cfg = {"type": "ccxt", "exchange": "cryptocom", "assets": {a: {"cls": "crypto", "symbol": f"{a}/USDC"} for a in COINS}}
     b = Crypto("rocket", ex_cfg)
     hist = b.history(list(b.assets))
     close = hist.pivot_table(index="date", columns="symbol", values="close")
@@ -67,7 +67,8 @@ def live(trade, execute):
         if a != pick and held * b.price(a) > 5:
             print(f"SELL {a} {held}", b.order(a, -held) if execute else "(preview)")
     if pick:
-        cash = float(b.ex.fetch_balance()["free"].get("USD", 0) or 0)
+        quote = next(iter(b.assets.values()))["symbol"].split("/")[1] if b.assets else "USDC"
+        cash = float(b.ex.fetch_balance()["free"].get(quote, 0) or 0)
         spend = min(cash * 0.98, b.equity() - b.position(pick) * b.price(pick))     # leave room for fees
         if spend > 10:
             print(f"BUY {pick} ${spend:,.2f}", b.order(pick, spend / b.price(pick)) if execute else "(preview, after sells)")
