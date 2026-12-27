@@ -1,0 +1,417 @@
+{
+ "strategy": "ultimate_trading_script.py",
+ "risk": {
+  "max_drawdown_stop": 0.3,
+  "min_trade_usd": 10,
+  "rebalance_band": 0.005
+ },
+ "accounts": {
+  "paper": {
+   "type": "paper",
+   "assets": {
+    "AAPL": {
+     "cls": "stock"
+    },
+    "ACN": {
+     "cls": "stock"
+    },
+    "ADBE": {
+     "cls": "stock"
+    },
+    "CRM": {
+     "cls": "stock"
+    },
+    "DELL": {
+     "cls": "stock"
+    },
+    "GOOG": {
+     "cls": "stock"
+    },
+    "INTU": {
+     "cls": "stock"
+    },
+    "LRCX": {
+     "cls": "stock"
+    },
+    "META": {
+     "cls": "stock"
+    },
+    "MSFT": {
+     "cls": "stock"
+    },
+    "NFLX": {
+     "cls": "stock"
+    },
+    "NVDA": {
+     "cls": "stock"
+    },
+    "ORCL": {
+     "cls": "stock"
+    },
+    "QCOM": {
+     "cls": "stock"
+    },
+    "RMD": {
+     "cls": "stock"
+    },
+    "SAP": {
+     "cls": "stock"
+    },
+    "TSLA": {
+     "cls": "stock"
+    },
+    "TSM": {
+     "cls": "stock"
+    },
+    "UBER": {
+     "cls": "stock"
+    },
+    "AUD": {
+     "cls": "forex"
+    },
+    "CAD": {
+     "cls": "forex"
+    },
+    "DKK": {
+     "cls": "forex"
+    },
+    "EUR": {
+     "cls": "forex"
+    },
+    "JPY": {
+     "cls": "forex"
+    },
+    "MXN": {
+     "cls": "forex"
+    },
+    "NZD": {
+     "cls": "forex"
+    },
+    "NOK": {
+     "cls": "forex"
+    },
+    "SGD": {
+     "cls": "forex"
+    },
+    "ZAR": {
+     "cls": "forex"
+    },
+    "SEK": {
+     "cls": "forex"
+    },
+    "CHF": {
+     "cls": "forex"
+    },
+    "GBP": {
+     "cls": "forex"
+    },
+    "BTC": {
+     "cls": "crypto"
+    },
+    "ETH": {
+     "cls": "crypto"
+    },
+    "LTC": {
+     "cls": "crypto"
+    },
+    "XRP": {
+     "cls": "crypto"
+    },
+    "ADA": {
+     "cls": "crypto"
+    },
+    "DOGE": {
+     "cls": "crypto"
+    },
+    "BCH": {
+     "cls": "crypto"
+    },
+    "LINK": {
+     "cls": "crypto"
+    },
+    "XLM": {
+     "cls": "crypto"
+    },
+    "WTI": {
+     "cls": "commodity"
+    },
+    "BRENT": {
+     "cls": "commodity"
+    }
+   }
+  },
+  "metatrader": {
+   "type": "mt5",
+   "allow_real_money": false,
+   "capital_cap_usd": null,
+   "assets": {
+    "AUD": {
+     "cls": "forex",
+     "symbol": "AUDUSD"
+    },
+    "CAD": {
+     "cls": "forex",
+     "symbol": "USDCAD",
+     "invert": true
+    },
+    "DKK": {
+     "cls": "forex",
+     "symbol": "USDDKK",
+     "invert": true
+    },
+    "EUR": {
+     "cls": "forex",
+     "symbol": "EURUSD"
+    },
+    "JPY": {
+     "cls": "forex",
+     "symbol": "USDJPY",
+     "invert": true
+    },
+    "MXN": {
+     "cls": "forex",
+     "symbol": "USDMXN",
+     "invert": true
+    },
+    "NZD": {
+     "cls": "forex",
+     "symbol": "NZDUSD"
+    },
+    "NOK": {
+     "cls": "forex",
+     "symbol": "USDNOK",
+     "invert": true
+    },
+    "SGD": {
+     "cls": "forex",
+     "symbol": "USDSGD",
+     "invert": true
+    },
+    "ZAR": {
+     "cls": "forex",
+     "symbol": "USDZAR",
+     "invert": true
+    },
+    "SEK": {
+     "cls": "forex",
+     "symbol": "USDSEK",
+     "invert": true
+    },
+    "CHF": {
+     "cls": "forex",
+     "symbol": "USDCHF",
+     "invert": true
+    },
+    "GBP": {
+     "cls": "forex",
+     "symbol": "GBPUSD"
+    },
+    "WTI": {
+     "cls": "commodity",
+     "symbol": "XTIUSD"
+    },
+    "BRENT": {
+     "cls": "commodity",
+     "symbol": "XBRUSD"
+    }
+   }
+  },
+  "ibkr": {
+   "type": "ibkr",
+   "port": 7497,
+   "allow_real_money": false,
+   "capital_cap_usd": null,
+   "assets": {
+    "AAPL": {
+     "cls": "stock",
+     "symbol": "AAPL"
+    },
+    "ACN": {
+     "cls": "stock",
+     "symbol": "ACN"
+    },
+    "ADBE": {
+     "cls": "stock",
+     "symbol": "ADBE"
+    },
+    "CRM": {
+     "cls": "stock",
+     "symbol": "CRM"
+    },
+    "DELL": {
+     "cls": "stock",
+     "symbol": "DELL"
+    },
+    "GOOG": {
+     "cls": "stock",
+     "symbol": "GOOG"
+    },
+    "INTU": {
+     "cls": "stock",
+     "symbol": "INTU"
+    },
+    "LRCX": {
+     "cls": "stock",
+     "symbol": "LRCX"
+    },
+    "META": {
+     "cls": "stock",
+     "symbol": "META"
+    },
+    "MSFT": {
+     "cls": "stock",
+     "symbol": "MSFT"
+    },
+    "NFLX": {
+     "cls": "stock",
+     "symbol": "NFLX"
+    },
+    "NVDA": {
+     "cls": "stock",
+     "symbol": "NVDA"
+    },
+    "ORCL": {
+     "cls": "stock",
+     "symbol": "ORCL"
+    },
+    "QCOM": {
+     "cls": "stock",
+     "symbol": "QCOM"
+    },
+    "RMD": {
+     "cls": "stock",
+     "symbol": "RMD"
+    },
+    "SAP": {
+     "cls": "stock",
+     "symbol": "SAP"
+    },
+    "TSLA": {
+     "cls": "stock",
+     "symbol": "TSLA"
+    },
+    "TSM": {
+     "cls": "stock",
+     "symbol": "TSM"
+    },
+    "UBER": {
+     "cls": "stock",
+     "symbol": "UBER"
+    },
+    "AUD": {
+     "cls": "forex",
+     "symbol": "AUDUSD"
+    },
+    "CAD": {
+     "cls": "forex",
+     "symbol": "USDCAD",
+     "invert": true
+    },
+    "DKK": {
+     "cls": "forex",
+     "symbol": "USDDKK",
+     "invert": true
+    },
+    "EUR": {
+     "cls": "forex",
+     "symbol": "EURUSD"
+    },
+    "JPY": {
+     "cls": "forex",
+     "symbol": "USDJPY",
+     "invert": true
+    },
+    "MXN": {
+     "cls": "forex",
+     "symbol": "USDMXN",
+     "invert": true
+    },
+    "NZD": {
+     "cls": "forex",
+     "symbol": "NZDUSD"
+    },
+    "NOK": {
+     "cls": "forex",
+     "symbol": "USDNOK",
+     "invert": true
+    },
+    "SGD": {
+     "cls": "forex",
+     "symbol": "USDSGD",
+     "invert": true
+    },
+    "ZAR": {
+     "cls": "forex",
+     "symbol": "USDZAR",
+     "invert": true
+    },
+    "SEK": {
+     "cls": "forex",
+     "symbol": "USDSEK",
+     "invert": true
+    },
+    "CHF": {
+     "cls": "forex",
+     "symbol": "USDCHF",
+     "invert": true
+    },
+    "GBP": {
+     "cls": "forex",
+     "symbol": "GBPUSD"
+    },
+    "WTI": {
+     "cls": "commodity",
+     "symbol": "USO"
+    },
+    "BRENT": {
+     "cls": "commodity",
+     "symbol": "BNO"
+    }
+   }
+  },
+  "crypto": {
+   "type": "ccxt",
+   "exchange": "kraken",
+   "allow_real_money": false,
+   "capital_cap_usd": null,
+   "assets": {
+    "BTC": {
+     "cls": "crypto",
+     "symbol": "BTC/USD"
+    },
+    "ETH": {
+     "cls": "crypto",
+     "symbol": "ETH/USD"
+    },
+    "LTC": {
+     "cls": "crypto",
+     "symbol": "LTC/USD"
+    },
+    "XRP": {
+     "cls": "crypto",
+     "symbol": "XRP/USD"
+    },
+    "ADA": {
+     "cls": "crypto",
+     "symbol": "ADA/USD"
+    },
+    "DOGE": {
+     "cls": "crypto",
+     "symbol": "DOGE/USD"
+    },
+    "BCH": {
+     "cls": "crypto",
+     "symbol": "BCH/USD"
+    },
+    "LINK": {
+     "cls": "crypto",
+     "symbol": "LINK/USD"
+    },
+    "XLM": {
+     "cls": "crypto",
+     "symbol": "XLM/USD"
+    }
+   }
+  }
+ }
+}

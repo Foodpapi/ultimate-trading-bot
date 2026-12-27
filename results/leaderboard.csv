@@ -1,0 +1,31 @@
+rank,strategy,name,growth_of_10k,cagr_%,vol_%,sharpe,max_drawdown_%,years_1_7_sharpe,years_8_10_sharpe,winning_years
+1,s22_risk_parity,"Risk parity (hold everything, equal risk)",33446.18,12.83,11.04,1.15,-25.86,1.08,1.32,9
+2,s24_dual_momentum,Dual momentum (relative and absolute),24235.58,9.26,8.75,1.06,-13.71,1.01,1.14,9
+3,s29_machine_learning,Machine learning (walk-forward logistic regression),22498.57,8.45,9.96,0.86,-23.35,0.84,0.90,9
+4,s05_ts_momentum,"Time-series momentum (12 months, skip 1)",17507.07,5.76,7.68,0.77,-14.15,0.79,0.70,8
+5,s01_sma_crossover,Moving average crossover (50/200),16437.16,5.10,7.45,0.70,-15.44,0.91,0.08,8
+6,s28_turn_of_month,Turn-of-month seasonality,14280.10,3.63,5.83,0.64,-17.54,1.15,-0.59,6
+7,s08_supertrend,Supertrend (ATR bands),13043.13,2.69,4.91,0.57,-12.76,0.63,0.38,8
+8,s04_donchian_breakout,Donchian channel breakout (Turtle),15877.06,4.73,8.89,0.56,-18.34,0.59,0.48,5
+9,s23_high_proximity,52-week high proximity,12986.91,2.65,4.91,0.56,-15.23,0.16,1.44,9
+10,s02_ema_crossover,Exponential average crossover (12/48),14537.32,3.81,7.43,0.54,-11.49,0.53,0.53,8
+11,s21_low_volatility,Low-volatility anomaly,12915.16,2.59,4.97,0.54,-10.92,0.86,-0.22,7
+12,s11_regression_slope,Linear regression slope with fit quality,14261.59,3.61,8.67,0.45,-18.11,0.44,0.45,8
+13,s09_ichimoku,Ichimoku cloud,14052.93,3.46,8.79,0.43,-19.03,0.37,0.55,6
+14,s10_kalman_trend,Kalman filter trend,13210.71,2.82,7.48,0.41,-16.78,0.35,0.53,7
+15,s25_long_term_reversal,Long-term reversal (value proxy),11848.01,1.71,4.77,0.38,-11.31,0.33,0.47,7
+16,s06_adx_trend,ADX directional movement,12958.14,2.63,7.61,0.38,-11.79,0.43,0.21,7
+17,s12_rsi_reversion,RSI(2) pullback in an uptrend,11818.97,1.69,5.61,0.33,-14.62,0.36,0.23,7
+18,s26_keltner_breakout,Volatility breakout (Keltner channel),11772.76,1.65,8.49,0.23,-20.49,0.28,0.10,5
+19,s17_cci,Commodity Channel Index breakout,11584.85,1.48,8.96,0.21,-18.39,0.36,-0.20,4
+20,s20_xs_momentum,Cross-sectional momentum (6 months),10962.21,0.92,5.06,0.21,-12.94,-0.10,0.80,6
+21,s13_bollinger_reversion,Bollinger band reversion,10716.91,0.69,8.71,0.12,-23.39,-0.02,0.52,6
+22,s07_parabolic_sar,Parabolic stop-and-reverse,10185.85,0.18,6.93,0.06,-16.96,0.08,0.01,5
+23,s03_macd,MACD signal-line cross,9943.96,-0.06,7.28,0.03,-16.45,0.23,-0.57,6
+24,s27_volatility_regime,Volatility regime switch,9958.69,-0.04,6.83,0.03,-18.33,-0.01,0.12,5
+25,s19_pairs_stat_arb,Pairs trading (statistical arbitrage),9868.70,-0.13,2.39,-0.04,-5.88,0.14,-0.44,5
+26,s16_williams_r,Williams %R,7928.74,-2.29,8.18,-0.24,-28.47,-0.30,-0.06,4
+27,s15_stochastic,Stochastic oscillator,7586.90,-2.72,8.45,-0.28,-34.90,-0.38,-0.03,4
+28,s14_zscore_reversion,Scaled 50-day z-score reversion,7150.66,-3.30,7.94,-0.38,-36.03,-0.29,-0.59,2
+29,s30_grid_trading,Grid trading around a moving anchor,7447.21,-2.90,6.04,-0.46,-29.00,-0.51,-0.31,4
+30,s18_short_term_reversal,Weekly cross-sectional reversal,6724.46,-3.89,4.09,-0.95,-35.36,-0.94,-0.97,0
